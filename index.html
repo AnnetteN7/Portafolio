@@ -8,14 +8,15 @@
 
   <!-- Fuentes de Google -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap"
-    rel="stylesheet"
-  />
+ 
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=
+  Space+Grotesk:wght@400;600;700;800&display=swap" 
+  rel="stylesheet" />
 
   <!-- Enlazamos el archivo de estilos -->
-  <link rel="stylesheet" href="estilos.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
@@ -24,15 +25,292 @@
   <span class="nav-logo">AN_DEV</span>
  
   <ul class="nav-links">
-    <li><a href="#inicio">Inicio</a></li>
-    <li><a href="#sobre-mi">Sobre mí</a></li>
+  
+    <li><a href="#hero">Sobre mí</a></li>
     <li><a href="#proyectos">Proyectos</a></li>
+    <li><a href="#habilidades">Habilidades</a></li>
     <li><a href="#contactos">Contactos</a></li>
   </ul>
-  
-    <a href="malito:annette.navarrop@gmail.com"
-  class="btn-nav">Hablemos ↗</a>  
+
+    <button class="nav-cta">⬇ Descargar CV</button>
+     <button class="hamburger" id="ham"
+     onclick="document.getElementById('mob').classList.toggle('open')">
+    <span></span><span></span><span></span></button>
+     
  </nav>
+
+ <!-- Menú móvil-->
+  <div class="mobile-menu" id="mob">
+    <a href="#hero" onclick="document.getElementById('mob').classList.remove('open')">Sobre mí</a>
+    <a href="#proyectos" onclick="document.getElementById('mob').classList.remove('open')">Proyectos</a>
+    <a href="#habilidades" onclick="document.getElementById('mob').classList.remove('open')">Habilidades</a>
+    <a href="#contactos" onclick="document.getElementById('mob').classList.remove('open')">Contactos</a>
+    <button class="btn btn-solid">⬇ Descargar CV</button>
+  </div>
+
+ <!--====HERO (sección principal)====-->
+ <section id="hero">
+      <div class="glow-orb glow-1"></div>
+        <div class="glow-orb glow-2"></div>
+
+       <!-- CONTENIDO PRINCIPAL-->
+       <div class="hero-inner">
+
+        <!-- COLUMNA IZQUIERDA-->
+          <div class="hero-content">
+            <span class="hero-badge">Hola, soy</span>
+            <h1 class="hero-name">
+              Annette <br/>
+           <span class="accent glow-text">Navarro</span>
+            </h1>
+             <p class="hero-subtitle">
+          Estudiante de <strong>Análisis de Datos</strong> y <strong>Desarrollo Web</strong>
+        </p>
+     <p class="hero-desc">
+      Me apasiona transformar datos en información valiosa y construir experiencias web que conecten con las personas. Siempre aprendiendo,
+      siempre mejorando.
+     </p>
+         <!-- BOTONES -->
+       <div class="hero-buttons">
+            <button class="btn btn-solid" onclick="document.querySelector('#proyectos').scrollIntoView({behavior:'smooth'})">
+              Ver Mis Proyectos →</button>
+
+              <button class="btn btn-outline" onclick="document.querySelector('#contacto').scrollIntoView({behavior:'smooth'})">
+                Contáctame
+              </button>
+          </div>
+          </div> 
+         
+          <!-- COLUMNA DERECHA-->
+
+           <div class="hero-photo-wrap">
+            <div class="hero-photo">
+              <div class="av-circle"></div>
+              <div class="ph-line" style="width: 60%"></div>
+              <div class="ph-line" style="width: 42%"></div>
+              <div class="float-badge">📊 Data + Dev</div>
+          </div>
+        </div>
+      <div>
+       
+</section>
+    
+ <!--=== Lema ===-->
+
+ <section id="lema">
+   <div class="lema-inner">
+    <div>
+      <div class="lema-icon">💡</div>
+       <h2 class="section-title">
+        Convirtiendo datos en<br><span class="accent">decisiones inteligentes.</span>
+       </h2>
+    </div>
+    <div class="lema-cards">
+      <div class="lema-card">
+         <div class="lema-card-icon">📖</div>
+         <h4>En formación</h4>
+          <p>Estudiante activa en análisis de datos y desarrollo web, aplicando lo aprendido en proyectos reales.</p>
+      </div>
+        <div  class="lema-card">
+          <div class="lema-card-icon">🎯</div>
+           <h4>Enfoque</h4>
+            <p>Diseñar soluciones basadas en datos que generen impacto medible y valor tangible.</p>
+        </div>
+          <div class="lema-card">
+             <div class="lema-card-icon">🔭</div>
+             <h4>Objetivos</h4>
+             <p>Convertirme en referente en inteligencia de datos combinada con desarrollo front-end.</p>
+          </div>
+       </div>
+    </div>
+ </section>
+
+ <!--=== Habilidades ===-->
+
+   <section id="habilidades">
+    <div class="section-header">
+      <span class="section-label">Tecnologías</span>
+      <h2 class="section-title">Habilidades</h2>
+    </div>
+     <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon" style="background: #2a1010;">🌐</div>
+         <div><div class="skill-name">HTML</div>
+          <div class="skill-bar"></div></div>
+     </div>
+       <div class="skill-card">
+        <div class="skill-icon" style="background: #0f1528;">🎨</div>
+          <div><div class="skill-name">CSS</div>
+          <div class="skill-bar"></div></div>
+       </div>
+
+       <div class="skill-card">
+        <div class="skill-icon" style="background: #1f1b08;">⚡</div>
+          <div><div class="skill-name">JavaScript</div>
+          <div class="skill-bar"></div></div>
+       </div>
+       <div class="skill-card">
+        <div class="skill-icon" style="background: #0f1a28;">🗄️</div>
+          <div><div class="skill-name">SQL</div>
+          <div class="skill-bar"></div></div>
+       </div>
+       <div class="skill-card">
+        <div class="skill-icon" style="background: #0d1f12;">📊</div>
+          <div><div class="skill-name">Excel</div>
+          <div class="skill-bar"></div></div>
+       </div>
+       <div class="skill-card">
+        <div class="skill-icon" style="background: #1f1008;">🔧</div>
+          <div><div class="skill-name">Git</div>
+          <div class="skill-bar"></div></div>
+       </div>
+       <div class="skill-card">
+        <div class="skill-icon" style="background: #1e1808;">📈</div>
+          <div><div class="skill-name">Power BI</div>
+          <div class="skill-bar"></div></div>
+       </div>
+       <div class="skill-card">
+        <div class="skill-icon" style="background: #10141f;">🐍</div>
+          <div><div class="skill-name">Python</div>
+          <div class="skill-bar"></div></div>
+       </div>
+     </div>
+   </section>
+   
+
+    <!--==== PROYECTOS ====-->
+      <section id="proyectos">
+           
+        <div class="section-header">
+          <span class="section-label">Portafolio</span>
+             <h2 class="section-title">Proyectos</h2>
+           </div>
+             <div class="projects-grid">
+              <div class="project-card">
+                <div class="project-preview">📊</div>  
+                <div class="project-title">Dashboard de Ventas</div>
+                <p class="project-desc">Visualización interactiva de métricas con filtros dinámicos y KPIs en tiempo real.</p>
+
+                <div class="project-tags">
+                  <span class="tag">Power BI</span>
+                  <span class="tag">Excel</span>
+                  <span class="tag">SQL</span>
+                </div>
+                <a href="#" class="project-link">Ver proyecto ↗</a>
+              </div>
+              <div class="project-card">
+                <div class="project-preview">🗄️</div>
+                 <div class="project-title">Análisis de Datos con SQL</div>
+                 <p class="project-desc">Consultas avanzadas para análisis de comportamiento de clientes y segmentación.</p>
+                 <div class="project-tags">
+                  <span class="tag">SQL</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">Pandas</span>
+                 </div>
+                 <a href="#" class="project-link">Ver proyecto  ↗</a>
+              </div>
+               <div class="project-card">
+                <div class="project-preview">🌐</div>
+                <div class="project-title">Portafolio Web</div>
+                <p class="project-desc">Sitio web personal responsivo que muestra proyectos,habilidades y experiencia.</p>
+                <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                </div>
+                <a href="#" class="project-link">Ver proyecto ↗ </a>
+               </div>
+             </div>
+      </section>
+
+      <!--=== STATS ===-->
+
+      <section id="stats">
+        <div class="stats-panel">
+          <div class="stat-item">
+            <div class="stat-icon">📄</div>
+             <div class="stat-value">10+</div>
+              <div class="stat-label">Proyectos Completados</div>
+          </div>
+             <div class="stat-item">
+               <div class="stat-icon">💻</div>
+                <div class="stat-value">1,000+</div>
+                 <div class="stat-label">Líneas de código</div>
+          </div>
+               <div class="stat-item">
+                 <div class="stat-icon">🎯</div>
+                  <div class="stat-value">100%</div>
+                   <div class="stat-label">Dedicación</div>
+           </div>
+        </div>
+
+    </section>
+
+      <!-- ==== CONTACTO ==== -->
+
+      <section id="contactos">
+        <div class="contact-inner">
+          <div>
+            <span class="section-label">Contacto</span>
+             <h2 class="section-title">¿Construimos algo <span class="accent"> juntos? </span></h2>
+              <p class="contact-desc">
+               Estoy disponible para colaboraciones, prácticas o proyectos freelance.
+               ¡No dudes en escribirme!
+              </p>
+                <div class="contact-links">
+                 <div class="contact-link-item">
+                  <div class="contact-link-icon">✉️ </div>
+            <div>
+            <div class="contact-link-label">Email</div>
+              <div class="contact-link-value">annette.navarrop@gmail.com</div>
+               </div> 
+            </div>
+           
+            <div class="contact-link-item">
+            <div class="contact-link-icon">💼</div>
+              <div>
+                <div class="contact-link-label">LinkedIn</div>
+                  <div class="contact-link-value">linkedin.com/in/annette</div>
+              </div>
+          </div>
+           <div class="contact-link-item">
+            <div class="contact-link-icon">🐙</div>
+              <div>
+                <div class="contact-link-label">GitHub</div>
+                   <div class="contact-link-value">github.com/annette</div>
+               </div>
+              </div>
+              </div>
+             <div>
+           </div>
+        </div>
+        <div class="contact-form">
+          <h3>Enviar mensaje</h3>
+            <form onsubmit="event.preventDefault();alert('¡Mensaje enviado! 💜');this.reset()">
+              <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Tu nombre" required/>
+              </div>
+              <div class="form-group">
+                 <label for="email">Email</label>
+                  <input type="email" id="email" placeholder="tu@email.com" required/>
+              </div>
+              <div class="form-group">
+                 <label for="mensaje">Mensaje</label>
+                  <textarea id="mensaje" rows="4" placeholder="¿En qué puedo ayudarte?" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-solid form-submit">✉ Enviar mensaje</button>
+          </form>
+        </div>
+        
+      </div>
+</section>
+
+      <!-- ==== PIE DE PÁGINA ==== -->
+       <footer>
+        <span class="footer-logo">AN_DEV</span>
+         <p class="footer-copy">@ 2026 Annette Navarro . Todos los derechos reservados</p>
+       </footer>
 
 </body>
 </html>
